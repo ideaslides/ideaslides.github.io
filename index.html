@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Executive Presentation Design Reference — Palettes & Chart Matrix | IdeaSlides</title>
+  <meta name="description" content="Open reference guide for executive PowerPoint design. Low-saturation consulting color palettes with one-click HEX copy and a structured chart selection matrix." />
+  <link rel="canonical" href="https://ideaslides.github.io/" />
+
+  <!-- 第 5 步做 Google Search Console 验证时，把验证标签粘贴在下面这一行 -->
+  <!-- <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE" /> -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Executive Presentation Design Reference",
+    "url": "https://ideaslides.github.io/",
+    "description": "Low-saturation color palettes and chart selection standards for corporate and consulting slide decks.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "IdeaSlides",
+      "url": "https://ideaslides.com"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1e3a5f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 56px 24px 80px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 32px; margin-bottom: 48px; }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 14px; }
+    .lead { font-size: 16px; color: var(--muted); max-width: 680px; }
+    section { margin-bottom: 56px; }
+    h2 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 8px; }
+    .section-desc { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+    .palette-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 20px;
+    }
+    .card-title { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+    .card-sub { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .swatch {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 0;
+      text-align: left;
+      transition: transform 0.12s ease;
+    }
+    .swatch:hover { transform: translateY(-2px); }
+    .swatch-color { height: 48px; width: 100%; display: block; }
+    .swatch-code {
+      display: block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--ink);
+      padding: 6px;
+      text-align: center;
+    }
+    table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); font-size: 14px; }
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: #f8fafc; font-weight: 600; font-size: 13px; color: var(--ink); }
+    td { color: var(--muted); }
+    td:first-child { color: var(--ink); font-weight: 500; }
+    .resource-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 24px;
+    }
+    .resource-box p { font-size: 15px; color: var(--muted); margin-bottom: 14px; }
+    .resource-box p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+    a:hover { opacity: 0.78; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 10px 16px;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">Open Presentation Standards</div>
+      <h1>Executive Slide Color Palettes &amp; Chart Selection Guide</h1>
+      <p class="lead">
+        A concise visual specification for board updates, strategy reviews, and analytical reports. Click any swatch below to copy its HEX value directly into PowerPoint or Figma.
+      </p>
+    </header>
+
+    <section>
+      <h2>Low-Saturation Consulting Palettes</h2>
+      <p class="section-desc">Built around a neutral canvas, a single primary dark anchor, and muted secondary tones to keep data series readable in print and projection.</p>
+      <div class="palette-grid">
+        <div class="card">
+          <div class="card-title">Strategy Navy</div>
+          <div class="card-sub">Board decks, corporate strategy, M&amp;A reviews</div>
+          <div class="swatches">
+            <button class="swatch" data-hex="#0F2537"><span class="swatch-color" style="background:#0F2537"></span><span class="swatch-code">#0F2537</span></button>
+            <button class="swatch" data-hex="#2C5282"><span class="swatch-color" style="background:#2C5282"></span><span class="swatch-code">#2C5282</span></button>
+            <button class="swatch" data-hex="#64748B"><span class="swatch-color" style="background:#64748B"></span><span class="swatch-code">#64748B</span></button>
+            <button class="swatch" data-hex="#E2E8F0"><span class="swatch-color" style="background:#E2E8F0"></span><span class="swatch-code">#E2E8F0</span></button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Clinical Teal</div>
+          <div class="card-sub">Healthcare analytics, biotech, smart hospital reports</div>
+          <div class="swatches">
+            <button class="swatch" data-hex="#0F3D3E"><span class="swatch-color" style="background:#0F3D3E"></span><span class="swatch-code">#0F3D3E</span></button>
+            <button class="swatch" data-hex="#1F6F78"><span class="swatch-color" style="background:#1F6F78"></span><span class="swatch-code">#1F6F78</span></button>
+            <button class="swatch" data-hex="#739598"><span class="swatch-color" style="background:#739598"></span><span class="swatch-code">#739598</span></button>
+            <button class="swatch" data-hex="#E6F0F0"><span class="swatch-color" style="background:#E6F0F0"></span><span class="swatch-code">#E6F0F0</span></button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Financial Graphite</div>
+          <div class="card-sub">Quarterly earnings, P&amp;L breakdowns, investor updates</div>
+          <div class="swatches">
+            <button class="swatch" data-hex="#18181B"><span class="swatch-color" style="background:#18181B"></span><span class="swatch-code">#18181B</span></button>
+            <button class="swatch" data-hex="#3F3F46"><span class="swatch-color" style="background:#3F3F46"></span><span class="swatch-code">#3F3F46</span></button>
+            <button class="swatch" data-hex="#166534"><span class="swatch-color" style="background:#166534"></span><span class="swatch-code">#166534</span></button>
+            <button class="swatch" data-hex="#F4F4F5"><span class="swatch-color" style="background:#F4F4F5"></span><span class="swatch-code">#F4F4F5</span></button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Editorial Ochre</div>
+          <div class="card-sub">Market research, industry outlooks, policy briefs</div>
+          <div class="swatches">
+            <button class="swatch" data-hex="#1C1917"><span class="swatch-color" style="background:#1C1917"></span><span class="swatch-code">#1C1917</span></button>
+            <button class="swatch" data-hex="#92400E"><span class="swatch-color" style="background:#92400E"></span><span class="swatch-code">#92400E</span></button>
+            <button class="swatch" data-hex="#78716C"><span class="swatch-color" style="background:#78716C"></span><span class="swatch-code">#78716C</span></button>
+            <button class="swatch" data-hex="#F5F5F4"><span class="swatch-color" style="background:#F5F5F4"></span><span class="swatch-code">#F5F5F4</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Chart Selection Matrix</h2>
+      <p class="section-desc">Match the data relationship to the lowest-friction visual format before opening PowerPoint.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Analytical Intent</th>
+            <th>Recommended Chart</th>
+            <th>Layout Rule</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bridge from start to end value</td>
+            <td>Waterfall Chart</td>
+            <td>Highlight positive variance in muted green and negative in slate red; keep intermediate bars neutral.</td>
+          </tr>
+          <tr>
+            <td>Rank categories by magnitude</td>
+            <td>Horizontal Bar Chart</td>
+            <td>Sort descending from top to bottom; place direct data labels at bar ends and remove horizontal axis gridlines.</td>
+          </tr>
+          <tr>
+            <td>Track trend over 6+ periods</td>
+            <td>Single or Dual Line Chart</td>
+            <td>Limit to 3 series maximum; label lines directly at the right endpoint instead of using a top legend.</td>
+          </tr>
+          <tr>
+            <td>Part-to-whole across segments</td>
+            <td>100% Stacked Bar or Marimekko</td>
+            <td>Avoid multi-slice pie charts beyond 3 categories; sort largest segment closest to the baseline.</td>
+          </tr>
+          <tr>
+            <td>Compare two metrics across entities</td>
+            <td>Quadrant Scatter Plot</td>
+            <td>Add dashed average reference lines and label only top-right leaders and notable outliers.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Ready-to-Edit PowerPoint Systems</h2>
+      <div class="resource-box">
+        <p>
+          All palettes and chart standards on this page are built directly into native master slides at
+          <a href="https://ideaslides.com">IdeaSlides</a>, including editable Excel-backed waterfall charts, KPI dashboards, and structured executive layouts.
+        </p>
+        <p>
+          Browse complete B2B presentation packages on the
+          <a href="https://ideaslides.com/templates">PowerPoint template catalog</a>, or inspect our open-source sample files on the
+          <a href="https://github.com/ideaslides">IdeaSlides GitHub organization</a>.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <span>Maintained by <a href="https://ideaslides.com">IdeaSlides</a></span>
+      <span>Open Reference Documentation</span>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast">Copied</div>
+
+  <script>
+    const toast = document.getElementById("toast");
+    let timer;
+    document.querySelectorAll(".swatch").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const hex = btn.getAttribute("data-hex");
+        navigator.clipboard.writeText(hex);
+        toast.textContent = "Copied " + hex;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(() => toast.classList.remove("show"), 1600);
+      });
+    });
+  </script>
+</body>
+</html>
